@@ -6,7 +6,7 @@ Smart fridge at 2 AM, snacks gone, under 15 words: leftovers quit, cheese unioni
 import os
 from pathlib import Path
 
-LINE = 'Sir, the leftovers quit, the cheese unionized; I only guard the light now.'
+LINE = 'Sir, the leftovers quit and the cheese unionized; I only guard the light.'
 LIMIT = 160
 
 
