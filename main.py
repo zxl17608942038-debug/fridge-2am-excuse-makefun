@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The 2 AM Fridge Excuse - one-liner for the make.fun bounty.
 
-Smart fridge at 2 AM, snacks gone, under 15 words: leftovers quit, cheese unionized, fridge guards light.
+A 2 AM fridge confession in thirteen words: the food resigned, the light stayed on duty.
 """
 import os
 from pathlib import Path
